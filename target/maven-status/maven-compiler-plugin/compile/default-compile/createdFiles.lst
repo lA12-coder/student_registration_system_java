@@ -1,0 +1,7 @@
+com\mycompany\student_registration_system\JakartaRestConfiguration.class
+com\studentregistration\dao\StudentDAO.class
+com\studentregistration\servlet\ShowAllServlet.class
+com\studentregistration\servlet\RegisterServlet.class
+com\mycompany\student_registration_system\resources\JakartaEE11Resource.class
+com\studentregistration\model\Student.class
+com\studentregistration\dao\DatabaseConnection.class
