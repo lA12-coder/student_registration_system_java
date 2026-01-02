@@ -1,0 +1,150 @@
+/* Core styling for Student Registration System */
+:root {
+  --primary: #2b6cb0; /* blue */
+  --accent: #2f855a; /* green */
+  --muted: #6b7280;
+  --bg: #f7fafc;
+  --card: #ffffff;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: Segoe UI, Roboto, Arial, sans-serif;
+  background: var(--bg);
+  margin: 0;
+  color: #112;
+}
+.container {
+  max-width: 980px;
+  margin: 32px auto;
+  padding: 16px;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+.nav {
+  display: flex;
+  gap: 12px;
+}
+.nav a {
+  background: transparent;
+  padding: 8px 12px;
+  color: var(--primary);
+  text-decoration: none;
+  border-radius: 6px;
+  border: 1px solid transparent;
+}
+.nav a:hover {
+  background: rgba(43, 108, 176, 0.08);
+}
+.card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.06);
+}
+.form-row {
+  margin-bottom: 14px;
+}
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+input[type="text"],
+input[type="email"],
+select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  font-size: 14px;
+}
+input[type="submit"] {
+  background: linear-gradient(90deg, var(--primary), #2c7be5);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+}
+input[type="submit"]:hover {
+  opacity: 0.95;
+}
+.field-error {
+  color: #c53030;
+  margin-top: 6px;
+  font-size: 13px;
+}
+.field-success {
+  color: var(--accent);
+  font-size: 13px;
+  margin-top: 6px;
+}
+.small {
+  font-size: 13px;
+  color: var(--muted);
+}
+.table-responsive {
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th,
+td {
+  padding: 12px 10px;
+  text-align: left;
+  border-bottom: 1px solid #eef2f7;
+}
+th {
+  background: linear-gradient(90deg, #eef6ff, #f0fff4);
+  color: var(--primary);
+  font-weight: 700;
+}
+tr:hover td {
+  background: #f8fafc;
+}
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .nav {
+    flex-wrap: wrap;
+  }
+}
+.message {
+  padding: 12px;
+  border-radius: 6px;
+  background: #f0fff4;
+  border: 1px solid #c6f6d5;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+.error {
+  padding: 12px;
+  border-radius: 6px;
+  background: #fff5f5;
+  border: 1px solid #fed7d7;
+  color: #c53030;
+  margin-bottom: 12px;
+}
+.footer {
+  margin-top: 18px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+.meta-redirect {
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 8px;
+}
